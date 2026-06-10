@@ -4,7 +4,7 @@
 <p align="center">Master of Cybersecurity (Monash, Group of Eight) | AWS Certified | Full Work Rights (485 Visa)</p>
 
 <p align="center">
-🔐 Cybersecurity Portfolio: [https://cybersecurity-portfolio-fadhih.vercel.app](https://cybersecurity-portfolio-drab.vercel.app/) |
+🔐 Cybersecurity Portfolio: https://cybersecurity-portfolio-drab.vercel.app |
 🌐 Dev Portfolio: https://my-portfolio-seven-tawny-79.vercel.app
 </p>
 <p align="center">
