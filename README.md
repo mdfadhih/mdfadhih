@@ -190,7 +190,7 @@ Full-stack RAG application — upload any PDF and chat with it using natural lan
   <a href="https://github.com/mdfadhih">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="https://cybersecurity-portfolio-fadhih.vercel.app">
+  <a href="https://cybersecurity-portfolio-drab.vercel.app">
     <img src="https://img.shields.io/badge/Security_Portfolio-38bdf8?style=for-the-badge&logo=vercel&logoColor=black" />
   </a>
   <a href="https://docuchat-navy.vercel.app">
