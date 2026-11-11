@@ -171,7 +171,7 @@ Full-stack RAG application — upload any PDF and chat with it using natural lan
 ## 🎯 Current Focus
 
 - 🔐 Actively seeking SOC Analyst / Security Analyst roles in Melbourne
-- 🛡️ Studying CompTIA Security+ SY0-701 (expected Aug 2026)
+- 🛡️ Studying CompTIA Security+ (Progress)
 - 🤖 Building AI-powered applications with RAG pipelines and LLM integration
 - ☁️ Expanding AWS and Azure security expertise
 - 🚀 Building production-ready applications with Next.js and TypeScript
