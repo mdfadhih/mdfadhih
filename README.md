@@ -19,7 +19,7 @@
 
 ## 🚀 About Me
 
-Cybersecurity graduate and Full Stack Developer with 3+ years building production applications and hands-on SOC operations experience across Azure Sentinel, Wazuh, and Splunk.
+Cybersecurity graduate and Full Stack Developer with 2+ years building production applications and hands-on SOC operations experience across Azure Sentinel, Wazuh, and Splunk.
 
 - 🔐 **Built 3 cybersecurity projects** — Azure Sentinel SOC lab, Wazuh+Splunk home lab (1,195 alerts), Python OWASP scanner
 - 🛡️ **SOC internship at Digillium** — 500+ monthly alerts triaged, 20% false positive reduction
