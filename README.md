@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Mohamed Fadhih</h1>
-<h3 align="center">Security & Cloud Engineer | Full Stack Developer</h3>
+<h3 align="center">Junior Security Analyst | Cloud & Full Stack Developer</h3>
 <p align="center">Azure Sentinel • Wazuh • Splunk • KQL • Python • React • Node.js • TypeScript • Melbourne, Australia</p>
-<p align="center">Master of Cybersecurity (Monash, Group of Eight) | AWS Certified | Full Work Rights (485 Visa)</p>
+<p align="center">Master of Cybersecurity (Monash, Group of Eight) | AWS Certified | Full Work Rights</p>
 
 <p align="center">
 🔐 Cybersecurity Portfolio: https://cybersecurity-portfolio-drab.vercel.app |
@@ -19,13 +19,13 @@
 
 ## 🚀 About Me
 
-Security & Cloud Engineer and Full Stack Developer with 3+ years building production applications and hands-on SOC operations experience across Azure Sentinel, Wazuh, and Splunk.
+Cybersecurity graduate and Full Stack Developer with 3+ years building production applications and hands-on SOC operations experience across Azure Sentinel, Wazuh, and Splunk.
 
 - 🔐 **Built 3 cybersecurity projects** — Azure Sentinel SOC lab, Wazuh+Splunk home lab (1,195 alerts), Python OWASP scanner
-- 🛡️ **SOC internship at Digillium** — 500+ monthly alerts triaged, zero missed critical events, 20% false positive reduction
+- 🛡️ **SOC internship at Digillium** — 500+ monthly alerts triaged, 20% false positive reduction
 - ☁️ **AWS CCP certified** | Master of Cybersecurity — Monash University (Group of Eight)
 - 🤖 **Built DocuChat** — full-stack RAG app with Gemini AI, vector embeddings and streaming responses
-- ⚡ **8+ production applications** serving 10,000+ daily users
+- ⚡ Supported **8 production applications** handling 10,000+ daily requests
 - 🌏 Based in **Melbourne, Australia** with full work rights (485 Visa)
 
 ### 🔐 What Makes My Profile Different
@@ -34,7 +34,7 @@ I combine security operations, cloud engineering, and full stack development —
 
 - ✅ **SOC operations** — real internship experience triaging 500+ monthly alerts in 24/7 production
 - ✅ **Hands-on lab work** — 1,195 Wazuh alerts, Azure Sentinel KQL rules, Kali Linux attack simulations
-- ✅ **Secure development** — OWASP Top 10, JWT/OAuth 2.0, IAM least-privilege built into every project
+- ✅ **Secure development** — OWASP Top 10, JWT/OAuth 2.0, RBAC and IAM least-privilege
 - ✅ **AI engineering** — RAG pipelines, vector search, LLM integration, streaming responses
 
 ---
@@ -87,14 +87,13 @@ I combine security operations, cloud engineering, and full stack development —
 ## 🏆 Featured Projects
 
 ### 🛡️ [Centralised Log Monitoring & Threat Detection](https://github.com/mdfadhih/soc-lab-threat-detection)
-**Tech:** Azure Sentinel · KQL · AWS CloudTrail · GuardDuty · Windows Server 2022 · NIST IR
+**Tech:** Azure Sentinel · KQL · MITRE ATT&CK · Windows Server 2022 · NIST IR
 
-Cloud SOC detection lab on Microsoft Azure — simulated 5 MITRE ATT&CK techniques, wrote 8 custom KQL detection rules, documented 3 NIST IR incident reports.
+Cloud SOC detection lab on Microsoft Azure — ran 5 attack simulations, wrote 5 custom KQL detection rules, documented 3 NIST IR incident reports.
 
-- 🎯 5 attack simulations: T1110 brute force · T1053 persistence · T1059.001 PowerShell · T1087 enumeration · T1078 valid accounts
-- 🔍 8 custom KQL Sentinel Analytics rules with MITRE mapping and tuning notes
-- 📋 3 full NIST IR incident reports with evidence chains and remediation
-- ☁️ AWS CloudTrail + GuardDuty layer for cloud threat detection
+- 🎯 Simulations: brute force (T1110) · process creation (T1059) · account enumeration (T1087) · PowerShell (T1059.001) · logon events (T1078)
+- 🔍 5 KQL rules with MITRE mapping and tuning notes, including scheduled task persistence (T1053)
+- 📋 3 NIST IR incident reports with evidence and remediation
 
 ---
 
@@ -104,7 +103,7 @@ Cloud SOC detection lab on Microsoft Azure — simulated 5 MITRE ATT&CK techniqu
 3-VM home SOC lab — Ubuntu (Wazuh SIEM), Windows Server 2022 (target), Kali Linux (attacker). Real attacks, real detections.
 
 - 🚨 1,195 total Wazuh alerts · Level 12 Critical detection (T1484 — Administrators group changed)
-- ⚔️ nmap · Hydra · Metasploit EternalBlue from Kali Linux attacker VM
+- ⚔️ nmap · Hydra · Metasploit EternalBlue vulnerability scan (no exploitation) from Kali Linux attacker VM
 - 📊 3 Splunk dashboards: Failed Login Monitor · Process Creation · Security Events Overview
 - 📋 3 NIST IR incident reports covering reconnaissance, brute force, privilege escalation
 
@@ -118,60 +117,42 @@ Custom Python web vulnerability scanner with 5 OWASP checks and HTML report gene
 - 🔍 5 checks: SQL injection (A03) · XSS (A03) · Open ports (A05) · Security headers (A05) · Directory traversal (A01)
 - 📄 Generates HTML reports with severity ratings, OWASP reference and remediation guidance
 - 🐳 Dockerised + GitHub Actions CI — spins up DVWA, runs pytest, executes full scan on every push
-- ✅ Confirmed detections across all 5 OWASP checks against DVWA
+- ✅ Tested against DVWA: flagged exposed ports and missing security headers
 
 ---
 
 ### 🤖 [DocuChat — AI-Powered Document Q&A](https://github.com/mdfadhih/Docuchat) &nbsp;[![Live Demo](https://img.shields.io/badge/Live%20Demo-▶-e8ff47?style=flat-square&labelColor=0e0e0f)](https://docuchat-navy.vercel.app)
-**Tech:** React · TypeScript · Node.js · Gemini AI · Supabase pgvector · Vercel · Render
+**Tech:** React · TypeScript · Node.js · Gemini AI · Supabase · Vercel · Render
 
 Full-stack RAG application — upload any PDF and chat with it using natural language.
 
 - 🧠 Complete RAG pipeline: PDF parsing → chunking → vector embeddings → cosine similarity → streaming LLM response
 - ⚡ Streaming responses token by token using Server-Sent Events
 - 🎯 Dynamic question suggestions generated from document content using Gemini AI
-- 🗄️ Vector storage with Supabase pgvector (768-dim Gemini embeddings)
+- 🗄️ 768-dim Gemini embeddings stored in Supabase, ranked by cosine similarity in Node.js
 
 ---
 
-### 🖼️ [Serverless Image Tagging Platform](https://github.com/mdfadhih/cloud_Based_Image_Storage)
-**Tech:** React · TypeScript · AWS Lambda · S3 · API Gateway · IAM
+### 🖼️ [Serverless Image Tagging Platform](https://github.com/mdfadhih/Cloud_Based_Image_Storage)
+**Tech:** React · TypeScript · AWS Lambda · S3 · API Gateway · DynamoDB · YOLO
 
-- Serverless architecture with secure S3 upload using presigned URLs and IAM least-privilege access control
-- Reduced image processing time by 30% with optimised Lambda functions
-- Sub-second response times across all endpoints
-
----
-
-### 🔍 [Job Search Platform](https://github.com/mdfadhih/genderEq)
-**Tech:** React · TypeScript · Python (Flask) · PostgreSQL · Mapbox
-
-- Full-stack application with dynamic filtering and map visualisation
-- Optimised PostgreSQL queries achieving sub-200ms response times
-- Increased user engagement by 35% through geospatial interface
+- Serverless image storage with automatic object tagging and thumbnail generation
+- Search by tag, edit tags and delete images; full-size views served through presigned URLs
 
 ---
 
-## 📈 GitHub Stats
+### 🔍 [Nari: Family-Friendly Job & Childcare Finder](https://github.com/mdfadhih/GenderEq)
+**Tech:** Python (Flask) · Jinja2 · JavaScript · Mapbox
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mdfadhih&show_icons=true&theme=react&hide_border=true&bg_color=1F222E&title_color=61DAFB&icon_color=61DAFB" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mdfadhih&theme=react&hide_border=true&background=1F222E&stroke=0D1117&ring=61DAFB&fire=61DAFB&currStreakLabel=61DAFB" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mdfadhih&layout=compact&theme=react&hide_border=true&bg_color=1F222E&title_color=61DAFB" />
-</p>
+- Company directory with filtering and comparison of family-friendly benefits
+- Map-based childcare search and commute route planning
 
 ---
 
 ## 🎯 Current Focus
 
 - 🔐 Actively seeking SOC Analyst / Security Analyst roles in Melbourne
-- 🛡️ Studying CompTIA Security+ (Progress)
+- 🛡️ Studying CompTIA Security+ (in progress)
 - 🤖 Building AI-powered applications with RAG pipelines and LLM integration
 - ☁️ Expanding AWS and Azure security expertise
 - 🚀 Building production-ready applications with Next.js and TypeScript
@@ -205,5 +186,5 @@ Full-stack RAG application — upload any PDF and chat with it using natural lan
 ---
 
 <p align="center">
-  <i>⚡ I combine security operations, cloud engineering, and full stack development — building things that are fast, secure, and production-ready.</i>
+  <i>⚡ I combine security operations, cloud engineering, and full stack development — building things with security in mind.</i>
 </p>
